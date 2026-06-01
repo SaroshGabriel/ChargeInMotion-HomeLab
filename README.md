@@ -5,7 +5,7 @@
 
 ![Status](https://img.shields.io/badge/status-live-00ff88)
 ![Host](https://img.shields.io/badge/host-Raspberry%20Pi%204-c51a4a?logo=raspberrypi&logoColor=white)
-![OS](https://img.shields.io/badge/OS-Debian%20Bookworm-a81d33?logo=debian&logoColor=white)
+![OS](https://img.shields.io/badge/OS-Raspberry%20Pi%20OS%20%C2%B7%20Bookworm-c51a4a?logo=raspberrypi&logoColor=white)
 ![Orchestration](https://img.shields.io/badge/Docker-Compose-2496ed?logo=docker&logoColor=white)
 ![Access](https://img.shields.io/badge/ingress-Cloudflare%20Tunnel-f38020?logo=cloudflare&logoColor=white)
 ![Auth](https://img.shields.io/badge/SSO-Authelia-1f2d3d)
