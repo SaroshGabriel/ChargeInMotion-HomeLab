@@ -34,6 +34,24 @@ proxies, and backups, I learned by breaking this and fixing it.
 
 ---
 
+## Hardware
+
+The whole stack runs on one small, well-cooled, battery-backed Pi — built to be
+an always-on appliance rather than a desk toy.
+
+| Part | Detail |
+|------|--------|
+| **Compute** | Raspberry Pi 4 Model B (4 GB) |
+| **OS** | Raspberry Pi OS 64-bit (Bookworm), headless |
+| **Case / cooling** | Aluminium heatsink-armour case (passive) + dual fans (5V, always-on for now) |
+| **Power / UPS** | Waveshare UPS HAT (B) with 2× Samsung 18650 Li-ion cells — rides out brief outages |
+| **Storage** | microSD (root) + USB-attached drives for media and backups |
+
+> The UPS HAT keeps the Pi alive through short power cuts so services and the DNS
+> resolver don't drop every time the mains flickers.
+
+---
+
 ## Initial Requirements
 
 | # | I wanted… | Outcome |
@@ -49,6 +67,7 @@ proxies, and backups, I learned by breaking this and fixing it.
 | 9 | Backups I actually trust | ✅ 3-tier pipeline incl. encrypted offsite |
 | 10 | Private remote shell into the box | ✅ Tailscale mesh + key-only SSH |
 | 11 | Know when a disk is filling up | ✅ Threshold alerts to my phone |
+| 12 | Ride out brief power cuts | ✅ Waveshare UPS HAT (B), 2× 18650 cells |
 
 ---
 
